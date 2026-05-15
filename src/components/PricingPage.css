@@ -1,0 +1,212 @@
+
+:root {
+  --warm-cream: #F5F1EA;
+  --darker-cream: #EDE7DC;
+  --charcoal-text: #2C2A26;
+  --soft-charcoal: #5B564E;
+  --warm-oak: #B8946A;
+  --muted-clay: #A87F65;
+  --stone-grey: #C7C0B5;
+}
+
+body {
+  background-color: var(--warm-cream);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: var(--soft-charcoal);
+  margin: 0;
+  padding: 2rem;
+}
+
+.pricing-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pricing-header {
+  text-align: left;
+  margin-bottom: 2rem;
+}
+
+.wordmark {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--charcoal-text);
+}
+
+.pricing-main {
+  text-align: center;
+}
+
+.pricing-heading {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-style: italic;
+  font-size: 3rem;
+  color: var(--charcoal-text);
+  margin-bottom: 0.5rem;
+}
+
+.pricing-subtitle {
+  display: block;
+  font-family: system-ui, sans-serif;
+  font-style: normal;
+  font-size: 1rem;
+  color: var(--soft-charcoal);
+}
+
+.billing-toggle {
+  margin: 2rem 0;
+}
+
+.billing-toggle button {
+  font-size: 0.9rem;
+  border: 1px solid var(--stone-grey);
+  background: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.billing-toggle button.active {
+  background-color: var(--darker-cream);
+  color: var(--charcoal-text);
+}
+
+.pricing-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background-color: var(--darker-cream);
+  padding: 2rem;
+  transition: transform 0.2s;
+  position: relative;
+  border-top: 1px solid transparent; /* For the recommended highlight */
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card.recommended {
+  border-top: 2px solid var(--warm-oak);
+}
+
+.recommended-label {
+  position: absolute;
+  top: -1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: transparent;
+  color: var(--warm-oak);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.2rem 0.5rem;
+}
+
+
+.card-header {
+  text-align: left;
+}
+
+.tier-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted-clay);
+}
+
+.tier-name {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 2rem;
+  color: var(--charcoal-text);
+  margin: 0.5rem 0;
+}
+
+.hairline-divider {
+  border-top: 1px solid var(--stone-grey);
+  margin: 1.5rem 0;
+}
+
+.price-container {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+.price {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 2.5rem;
+  color: var(--charcoal-text);
+}
+
+.price-prefix{
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--soft-charcoal)
+}
+
+.price-period {
+  font-size: 0.9rem;
+  color: var(--soft-charcoal);
+}
+
+.tagline {
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: var(--soft-charcoal);
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin-bottom: 2rem;
+  min-height: 150px;
+}
+
+.features li {
+  margin-bottom: 0.5rem;
+}
+
+.btn {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border-radius: 2px;
+  text-align: center;
+}
+
+.btn-outline {
+  border: 1px solid var(--charcoal-text);
+  color: var(--charcoal-text);
+  background: transparent;
+}
+
+.btn-solid {
+  border: none;
+  background-color: var(--charcoal-text);
+  color: var(--warm-oak);
+}
+
+.footer-note {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 0.9rem;
+  color: var(--muted-clay);
+}
+
+@media (max-width: 768px) {
+  .pricing-cards {
+    grid-template-columns: 1fr;
+  }
+}
